@@ -6,8 +6,9 @@ Welcome to the basercms wiki!
 
 * [baserCMS公式サイト](http://basercms.net/)
 * [baserCMSユーザー会](http://sites.google.com/site/baserusers/)
-* [baserCMSコア開発プロジェクト（Redmine）](http://project.e-catchup.jp/projects/show/basercms)
 * [baserCMSユーザーズフォーラム](http://forum.basercms.net)
+* [baserCMSコア開発プロジェクト（Redmine）](http://project.e-catchup.jp/projects/show/basercms)
+
 
 
 
