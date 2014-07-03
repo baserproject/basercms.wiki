@@ -1,7 +1,7 @@
 Welcome to the basercms wiki!
 
 コーポレートサイトにちょうどいいCMS「baserCMS」のコアパッケージのレポジトリです。<br />
-現在、2系の開発をすすめていますので、プルリクエストは、dev-2へお願いします。
+現在、3系の開発をすすめていますので、プルリクエストは、dev-3へお願いします。
 開発規約等に関しては、[こちら](http://project.e-catchup.jp/projects/basercms/wiki)をご覧下さい。
 
 * [baserCMS公式サイト](http://basercms.net/)
