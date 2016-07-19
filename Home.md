@@ -5,7 +5,7 @@ Welcome to the basercms wiki!
 開発規約等に関しては、[こちら](http://project.e-catchup.jp/projects/basercms/wiki)をご覧下さい。
 
 * [baserCMS公式サイト](http://basercms.net/)
-* [baserCMSユーザー会](http://sites.google.com/site/baserusers/)
+* [baserCMSコミュニティ](http://basercms.net/community/index)
 * [baserCMSユーザーズフォーラム](http://forum.basercms.net)
 * [baserCMSコア開発プロジェクト（Redmine）](http://project.e-catchup.jp/projects/show/basercms)
 * [baserCMS公式Wiki](http://wiki.basercms.net)
