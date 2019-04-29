@@ -1,5 +1,3 @@
-# baserCMSコアパッケージ開発者ガイド
-
 ここでは、baserCMSの本体であるコアパッケージの開発に参加する開発者向けのガイドラインをご紹介しています。
 baserCMSを利用した、Webサイトの構築や、Webアプリケーションの開発を目的とする開発者の方は、baserCMS公式サイトの[Webプログラマー向けの制作ドキュメント](http://basercms.net/manuals/3/programmers)を御覧ください。
 
