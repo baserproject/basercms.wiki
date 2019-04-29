@@ -12,7 +12,7 @@ baserCMSのコアパッケージです。コアプラグインとしてメール
   - [１系開発版（開発中止）](https://github.com/basercms/basercms/tree/dev-1)
   - [２系開発版（開発中止）](https://github.com/basercms/basercms/tree/dev-2)
   - [３系開発版（セキュリティフィックスのみ対応）](https://github.com/basercms/basercms/tree/dev-3)
-  - [３系開発版（現行開発版）](https://github.com/basercms/basercms/tree/dev-4)
+  - [4系開発版（現行開発版）](https://github.com/basercms/basercms/tree/dev-4)
 
 ## baserCMS公式サポートプラグイン
 
