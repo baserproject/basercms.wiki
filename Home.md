@@ -22,6 +22,6 @@ baserCMSに支援する方法はたくさんあります。 こちらのガイ�
 
 ### baserCMS 5
 
-CakePHP4 に対応するプロジェクトで、 ucmitz というコードネームで開発されています。
+CakePHP4 に対応するプロジェクトで、 ucmitz というコードネームで開発が進められています。
 
 - [ucmitz](https://github.com/baserproject/ucmitz)
