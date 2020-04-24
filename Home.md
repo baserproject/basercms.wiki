@@ -9,13 +9,9 @@ baserCMSに支援する方法はたくさんあります。 こちらのガイ�
 
 現在、baserCMS4の主たる機能実装が一通り落ち着き、ブラッシュアップとメンテナンスに取り組んでいます。また、CakePHP4に対応するbaserCMS5（コードネーム ucmitz）の開発も積極的に取り組んでいますので、次のロードマップを確認してください。
 
-### baserCMS 5
+### Next Release
 
-CakePHP4 に対応するプロジェクトで、 ucmitz というコードネームで開発されています。
-
-- [ucmitz](https://github.com/baserproject/ucmitz)
-
-### baserCMS 4.x
+#### baserCMS 4.x
 
 ブラッシュアップとメンテナンスのフェーズとなっています。プラグイン用のAPI拡充、ヘルパメソッドの拡充を進めていきます。
 
@@ -23,3 +19,9 @@ CakePHP4 に対応するプロジェクトで、 ucmitz というコードネー
 
 サポートは終了しました。baserCMS 4 へのアップグレードをおすすめします。
 ※ 新しいメジャーバージョンがリリースされた後、2年間のメンテナンスフェーズに入り、その後は、セキュリティに関する問題が発生したとしてもメンテナンスされなくなります。
+
+### baserCMS 5
+
+CakePHP4 に対応するプロジェクトで、 ucmitz というコードネームで開発されています。
+
+- [ucmitz](https://github.com/baserproject/ucmitz)
