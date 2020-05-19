@@ -25,3 +25,7 @@ baserCMSに支援する方法はたくさんあります。 こちらのガイ�
 「ucmitz」というコードネームのプロジェクトで CakePHP4 に対応する開発が進められています。
 
 - [ucmitz](https://github.com/baserproject/ucmitz)
+
+### ロードマップの詳細
+
+過去のロードマップも含め、詳細な情報は、 [baserCMS開発ロードマップ](https://docs.google.com/spreadsheets/d/1TZ71-O_9KiQM9xAB_a_jnSFVrH2dsyKowMLkyGLcI9g/edit#gid=0) をご覧ください。
