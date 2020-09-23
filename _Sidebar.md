@@ -27,7 +27,6 @@
   *  [[GitHub レポジトリ]]
   *  [動作環境](http://basercms.net/about/system)
   *  [[環境構築]]
-  *  [[Vagrantの問題]]
 
 ## 国際化
 
