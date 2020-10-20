@@ -26,14 +26,23 @@ brew install mamp
 
 ターミナルで上記のように入力して実行してください。たったこれだけでインストール完了です。手順がこれだけなので間違えることがありません。
 
-## baserCMSを設置
+## SQLiteを有効にする
 
-https://basercms.net/download/index.html<br>
-baserCMSのパッケージをダウンロードし、解凍した中身を、MAMPをインストールしたフォルダの `htdocs` フォルダ内に移動またはコピーします。サブフォルダを作って、そこに配置してもよいです。
+```
+extension=php_pdo.dll
+extension=php_sqlite.dll
+```
+
+MAMPフォルダ内の php.iniをテキストエディタを開いて、上記文字列の先頭に `#` が書かれていたら、SQLiteが無効になっているので、`#` を削除してください。
 
 ## MAMPを起動
 
 SpotlightやドックなどでMAMPを起動します。これで Mac がサーバになりました。
+
+## baserCMSを設置
+
+https://basercms.net/download/index.html<br>
+baserCMSのパッケージをダウンロードし、解凍した中身を、MAMPをインストールしたフォルダの `htdocs` フォルダ内に移動またはコピーします。サブフォルダを作って、そこに配置してもよいです。
 
 ## baserCMSをインストール
 
