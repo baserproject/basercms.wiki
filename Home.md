@@ -1,11 +1,3 @@
-# baserCMSの開発に参加しませんか？
-
-
-baserCMSを支援する方法はたくさんあります。 
-
-- [baserCMSへの貢献](https://github.com/baserproject/basercms/blob/dev-5/.github/CONTRIBUTING.md)
-
-　　
 ## ロードマップ
 
 現在、baserCMS５のメンテナンスに積極的に取り組んでいます。
@@ -22,6 +14,13 @@ baserCMSを支援する方法はたくさんあります。
 
 サポートは終了しました。baserCMS５ へのアップグレードをおすすめします。  
 ※ 新しいメジャーバージョンがリリースされた後、2年間のメンテナンスフェーズに入り、その後は、セキュリティに関する問題が発生したとしてもメンテナンスされなくなります。
+
+　
+## baserCMSへの貢献
+
+baserCMSを支援する方法はたくさんあります。 
+
+- [baserCMSへの貢献](https://github.com/baserproject/basercms/blob/dev-5/.github/CONTRIBUTING.md)
 
 　
 ## ロードマップの詳細
