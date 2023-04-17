@@ -16,15 +16,15 @@
 ※ 新しいメジャーバージョンがリリースされた後、2年間のメンテナンスフェーズに入り、その後は、セキュリティに関する問題が発生したとしてもメンテナンスされなくなります。
 
 　
+## ロードマップの詳細
+
+過去のロードマップも含め、詳細な情報は、 [baserCMS開発ロードマップ](https://docs.google.com/spreadsheets/d/1TZ71-O_9KiQM9xAB_a_jnSFVrH2dsyKowMLkyGLcI9g/edit#gid=0) をご覧ください。
+
+　
 ## baserCMSへの貢献
 
 baserCMSを支援する方法はたくさんあります。 
 
 - [baserCMSへの貢献](https://github.com/baserproject/basercms/blob/dev-5/.github/CONTRIBUTING.md)
-
-　
-## ロードマップの詳細
-
-過去のロードマップも含め、詳細な情報は、 [baserCMS開発ロードマップ](https://docs.google.com/spreadsheets/d/1TZ71-O_9KiQM9xAB_a_jnSFVrH2dsyKowMLkyGLcI9g/edit#gid=0) をご覧ください。
 
 　
