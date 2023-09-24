@@ -1,4 +1,4 @@
-baserCMSに興味を持って頂いたようですね、ありがとうございます。
+baserCMSに興味を持って頂いたようですね、ありがとうございます。  
 まずは、[baserCMSオフィシャルサイト](https://basercms.net/) や、[baserCMS公式ガイド](https://baserproject.github.io/5/) をご覧ください。
 
 また、今後のロードマップについては次をご覧ください。
