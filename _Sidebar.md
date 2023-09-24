@@ -1,1 +1,1 @@
-Wikiに登録しているページは古いドキュメントです。 新しいドキュメントは、[baserCMS公式ガイド](https://baserproject.github.io/5/) をご覧ください。
+↑↑↑ Wikiに登録されているページは古いドキュメントです。 新しいドキュメントは、[baserCMS公式ガイド](https://baserproject.github.io/5/) をご覧ください。
