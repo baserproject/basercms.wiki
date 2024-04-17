@@ -21,7 +21,7 @@ baserCMSに興味を持って頂いたようですね、ありがとうござい
 サポートは終了しました。baserCMS５ へのアップグレードをおすすめします。  
 ※ 新しいメジャーバージョンがリリースされた後、2年間のメンテナンスフェーズに入り、その後は、セキュリティに関する問題が発生したとしてもメンテナンスされなくなります。
 
-過去のロードマップも含め、詳細な情報は、 [baserCMS開発ロードマップ](https://docs.google.com/spreadsheets/d/1TZ71-O_9KiQM9xAB_a_jnSFVrH2dsyKowMLkyGLcI9g/edit#gid=0) をご覧ください。
+過去のロードマップも含め、詳細な情報は、 [baserCMS開発ロードマップ](https://docs.google.com/spreadsheets/d/1TZ71-O_9KiQM9xAB_a_jnSFVrH2dsyKowMLkyGLcI9g/edit#gid=2131306554) をご覧ください。
 
 　
 ## baserCMSへの貢献
