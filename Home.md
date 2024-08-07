@@ -28,6 +28,6 @@ baserCMSに興味を持って頂いたようですね、ありがとうござい
 
 baserCMSを支援する方法はたくさんあります。 
 
-- [baserCMSへの貢献](https://github.com/baserproject/basercms/blob/dev-5/.github/CONTRIBUTING.md)
+- [baserCMSへの貢献](https://github.com/baserproject/basercms/blob/5.1.x/.github/CONTRIBUTING.md)
 
 　
